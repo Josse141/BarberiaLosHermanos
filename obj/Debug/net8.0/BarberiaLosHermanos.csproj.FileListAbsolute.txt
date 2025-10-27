@@ -1,0 +1,14 @@
+C:\Users\josse\OneDrive\UAM\Progra 3\BarberiaLosHermanos\BarberiaLosHermanos\bin\Debug\net8.0\BarberiaLosHermanos.exe
+C:\Users\josse\OneDrive\UAM\Progra 3\BarberiaLosHermanos\BarberiaLosHermanos\bin\Debug\net8.0\BarberiaLosHermanos.deps.json
+C:\Users\josse\OneDrive\UAM\Progra 3\BarberiaLosHermanos\BarberiaLosHermanos\bin\Debug\net8.0\BarberiaLosHermanos.runtimeconfig.json
+C:\Users\josse\OneDrive\UAM\Progra 3\BarberiaLosHermanos\BarberiaLosHermanos\bin\Debug\net8.0\BarberiaLosHermanos.dll
+C:\Users\josse\OneDrive\UAM\Progra 3\BarberiaLosHermanos\BarberiaLosHermanos\bin\Debug\net8.0\BarberiaLosHermanos.pdb
+C:\Users\josse\OneDrive\UAM\Progra 3\BarberiaLosHermanos\BarberiaLosHermanos\obj\Debug\net8.0\BarberiaLosHermanos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\josse\OneDrive\UAM\Progra 3\BarberiaLosHermanos\BarberiaLosHermanos\obj\Debug\net8.0\BarberiaLosHermanos.AssemblyInfoInputs.cache
+C:\Users\josse\OneDrive\UAM\Progra 3\BarberiaLosHermanos\BarberiaLosHermanos\obj\Debug\net8.0\BarberiaLosHermanos.AssemblyInfo.cs
+C:\Users\josse\OneDrive\UAM\Progra 3\BarberiaLosHermanos\BarberiaLosHermanos\obj\Debug\net8.0\BarberiaLosHermanos.csproj.CoreCompileInputs.cache
+C:\Users\josse\OneDrive\UAM\Progra 3\BarberiaLosHermanos\BarberiaLosHermanos\obj\Debug\net8.0\BarberiaLosHermanos.dll
+C:\Users\josse\OneDrive\UAM\Progra 3\BarberiaLosHermanos\BarberiaLosHermanos\obj\Debug\net8.0\refint\BarberiaLosHermanos.dll
+C:\Users\josse\OneDrive\UAM\Progra 3\BarberiaLosHermanos\BarberiaLosHermanos\obj\Debug\net8.0\BarberiaLosHermanos.pdb
+C:\Users\josse\OneDrive\UAM\Progra 3\BarberiaLosHermanos\BarberiaLosHermanos\obj\Debug\net8.0\BarberiaLosHermanos.genruntimeconfig.cache
+C:\Users\josse\OneDrive\UAM\Progra 3\BarberiaLosHermanos\BarberiaLosHermanos\obj\Debug\net8.0\ref\BarberiaLosHermanos.dll
